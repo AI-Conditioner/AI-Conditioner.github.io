@@ -26,7 +26,7 @@ window.SITE_CONFIG = {
     statusBadge: "Prospective US Ph.D. Applicant",
     bioParagraphs: [
       "I am an M.S. student in Applied Mathematics at the Beijing Computational Science Research Center (CSRC), Graduate School of the China Academy of Engineering Physics (2024–2027), following my B.S. in Mathematics and Applied Mathematics from Xi'an Jiaotong University (2020–2024).",
-      "My background bridges numerical analysis, scientific computing, and machine learning. I am preparing applications for Ph.D. programs in the United States, and my arXiv preprints and full CV will be posted here soon."
+      "My background bridges numerical analysis, scientific computing, and machine learning. I am preparing applications for Ph.D. programs in the United States."
     ],
     heroLinks: [
       { label: "GitHub", url: "https://github.com/AI-Conditioner" },
