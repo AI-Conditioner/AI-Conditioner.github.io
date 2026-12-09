@@ -22,7 +22,7 @@ window.SITE_CONFIG = {
     headline: "Prospective US Ph.D. Applicant · Applied Mathematics & Computational Science",
     affiliation: "Beijing Computational Science Research Center (CSRC), GSCAEP",
     location: "Beijing, China",
-    email: "jslrmfp@gmail.com",
+    email: "ai.conditioner0@gmail.com",
     statusBadge: "Prospective US Ph.D. Applicant",
     bioParagraphs: [
       "I am an M.S. student in Applied Mathematics at the Beijing Computational Science Research Center (CSRC), Graduate School of the China Academy of Engineering Physics (2024–2027), following my B.S. in Mathematics and Applied Mathematics from Xi'an Jiaotong University (2020–2024).",
