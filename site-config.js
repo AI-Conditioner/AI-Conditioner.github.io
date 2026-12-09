@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
     description: "Academic homepage of Kunjian Wang featuring education background, research interests, graduate transcript, GRE General, GRE Mathematics Subject, and TOEFL iBT scores.",
     brand: "AI-Conditioner.github.io",
     footerOwner: "Kunjian Wang",
-    lastUpdated: "Nov 2026",
+    lastUpdated: "Dec 2026",
     // 可选动态扩展：填入 OpenAlex Author ID 即可从支持 CORS 的 OpenAlex API 实时拉取论文与引用统计；留空则纯静态展示
     openAlexAuthorId: ""
   },
@@ -38,6 +38,7 @@ window.SITE_CONFIG = {
   },
 
   news: [
+    { date: "2026.12", text: "Released preprint and pure-JAX codebase on variational equilibrium and Functional ALM for deep biharmonic PDEs." },
     { date: "2026.05", text: "Updated graduate transcript at CSRC / GSCAEP (32.0 credits, GPA 3.18 / 4.00)." },
     { date: "2026.04", text: "Completed TOEFL iBT — Overall 5.0 / 6 (100 / 120, CEFR C1)." },
     { date: "2025.11", text: "Completed GRE General Test — 323 + 3.5 (Verbal 155 / Quant 168 / AW 3.5)." },
@@ -85,8 +86,22 @@ window.SITE_CONFIG = {
     ]
   },
 
-  // 论文模块暂保留板块常驻并留空；后续发表 arXiv 后直接在此数组添加条目即可
-  papers: [],
+  papers: [
+    {
+      title: "Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs",
+      authors: "Kunjian Wang",
+      highlightAuthor: "Kunjian Wang",
+      badge: "Preprint",
+      topic: "AI4PDE / Optimization",
+      venue: "Preprint (cs.LG)",
+      year: "2026",
+      tldr: "Explains antiparallel equilibrium distortion in penalized fourth-order Deep Ritz objectives, stabilizes subspace natural gradients via chunked Woodbury-Nystrom preconditioning and deterministic tail-guards, and breaks O(1/beta) penalty floors via multiplier-free Functional Variational ALM (F-ALM) across 729 pure-JAX float64 runs.",
+      abstract: "Training Deep Ritz neural solvers on fourth-order biharmonic partial differential equations stalls or diverges under squared operator ill-conditioning (kappa^2 growth) and stiff boundary penalties (beta in [10^4, 10^6]). Across 729 double-precision (float64) pure-JAX runs spanning nine 2D and 3D linear and nonlinear biharmonic formulations under an 11.2 GiB memory budget, we establish four mechanistic and algorithmic results: (1) Euler-Lagrange force balance forces interior and boundary gradients into an antiparallel equilibrium (cos -> -1), destroying gradient surgeries (ConFIG, PCGrad) while natural-gradient preconditioning lifts secondary curvature lambda_10 by 3,136x over Adam; (2) we prove exact O(beta^-1) penalty floors with transient below-floor crossover, premature VarPro collapse, and O(d^2) Hard-BC corner drift; (3) overlapping subspace cycling, 256-point chunked jacrev (11.7x VRAM reduction), Woodbury/Nystrom preconditioning, Safe-VarPro, and a deterministic probe tail-guard allow skip-free Plain-MLP to match RitzNet at 3.1x lower 3D memory; and (4) multiplier-free Functional Variational ALM (F-ALM) replays frozen stage checkpoints via shifted boundary targets without altering the Gauss-Newton matrix, outperforming baselines by 12.4x-28.9x (p < 0.008) on cubic nonlinear biharmonic PDEs and zero-teacher cold starts.",
+      pdfUrl: "./assets/deep-biharmonic-paper.pdf",
+      codeUrl: "https://github.com/AI-Conditioner/deep-biharmonic-spring-falm",
+      bibtex: "@misc{wang2026biharmonic,\n  title={Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs},\n  author={Kunjian Wang},\n  year={2026},\n  note={Preprint / Software: https://github.com/AI-Conditioner/deep-biharmonic-spring-falm}\n}"
+    }
+  ],
 
   // CV 模块暂保留板块常驻并留空；后续放入 assets/cv.pdf 后将 pdfUrl 改为 "./assets/cv.pdf"
   cv: {
