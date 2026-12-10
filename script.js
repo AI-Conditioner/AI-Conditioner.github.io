@@ -226,13 +226,9 @@
     });
 
     var newsList = document.getElementById("news-list");
-    newsList.innerHTML = "";
-    (config.news || []).forEach(function (item) {
-      var li = el("li", "news-item");
-      li.appendChild(el("span", "news-date", item.date));
-      li.appendChild(el("span", "news-text", item.text));
-      newsList.appendChild(li);
-    });
+    if (newsList) {
+      newsList.innerHTML = "";
+    }
 
     document.getElementById("footer-year").textContent = new Date().getFullYear();
     document.getElementById("footer-owner").textContent = config.site.footerOwner || profile.name;

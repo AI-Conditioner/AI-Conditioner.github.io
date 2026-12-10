@@ -37,13 +37,7 @@ window.SITE_CONFIG = {
     ]
   },
 
-  news: [
-    { date: "2026.12", text: "Released preprint and pure-JAX codebase on variational equilibrium and Functional ALM for deep biharmonic PDEs." },
-    { date: "2026.05", text: "Updated graduate transcript at CSRC / GSCAEP (32.0 credits, GPA 3.18 / 4.00)." },
-    { date: "2026.04", text: "Completed TOEFL iBT — Overall 5.0 / 6 (100 / 120, CEFR C1)." },
-    { date: "2025.11", text: "Completed GRE General Test — 323 + 3.5 (Verbal 155 / Quant 168 / AW 3.5)." },
-    { date: "2025.10", text: "Completed GRE Mathematics Subject Test — Scaled Score 900 (90th Percentile)." }
-  ],
+  news: [],
 
   education: [
     {
