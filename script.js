@@ -310,7 +310,7 @@
     var searchWrap = document.querySelector(".paper-controls");
     bar.innerHTML = "";
     var papers = config.papers || [];
-    if (papers.length === 0) {
+    if (papers.length <= 1) {
       bar.style.display = "none";
       if (searchWrap) searchWrap.style.display = "none";
       return;
@@ -348,7 +348,7 @@
       list.appendChild(el("div", "empty-state", t("papersEmptyDefault")));
       return;
     }
-    if (sub) sub.style.display = "";
+    if (sub) sub.style.display = papers.length <= 1 ? "none" : "";
     var query = state.searchQuery.trim().toLowerCase();
 
     var filtered = papers.filter(function (paper) {
