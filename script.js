@@ -131,7 +131,7 @@
         var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
         document.documentElement.dataset.theme = next;
         try {
-          localStorage.setItem("site-theme", next);
+          localStorage.setItem("site-theme-v2", next);
         } catch (e) {
           // 忽略隐私存储限制
         }

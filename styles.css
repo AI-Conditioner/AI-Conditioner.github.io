@@ -1,6 +1,21 @@
 /* Minimalist US Academic Homepage Stylesheet (Jon Barron / Stanford CS style) */
 
-:root {
+:root,
+[data-theme="dark"] {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --ink: #f3f4f6;
+  --ink-secondary: #b8c0cc;
+  --ink-muted: #8a94a6;
+  --border: #1f242c;
+  --accent: #6cb6ff;
+  --accent-hover: #9cd0ff;
+  --font-sans: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif: "Georgia", "Times New Roman", "Songti SC", "SimSun", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+[data-theme="light"] {
   --bg: #ffffff;
   --surface: #ffffff;
   --ink: #1f2328;
@@ -9,20 +24,6 @@
   --border: #e5e7eb;
   --accent: #1772d0;
   --accent-hover: #0f4c81;
-  --font-sans: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --font-serif: "Georgia", "Times New Roman", "Songti SC", "SimSun", serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-
-[data-theme="dark"] {
-  --bg: #111317;
-  --surface: #181b20;
-  --ink: #e6edf3;
-  --ink-secondary: #c0c8d2;
-  --ink-muted: #8b949e;
-  --border: #2c313a;
-  --accent: #6cb6ff;
-  --accent-hover: #96cbff;
 }
 
 *,

@@ -9,11 +9,10 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('site-theme');
-        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+        var saved = localStorage.getItem('site-theme-v2');
+        document.documentElement.dataset.theme = saved || 'dark';
       } catch (e) {
-        document.documentElement.dataset.theme = 'light';
+        document.documentElement.dataset.theme = 'dark';
       }
     })();
   </script>

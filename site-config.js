@@ -73,10 +73,10 @@ window.SITE_CONFIG = {
       }
     ],
     personal: [
-      { name: "Algorithmic Problem Solving", detail: "Data structures, competitive algorithms, and mathematical puzzles." },
       { name: "AI Coding Workflows", detail: "Exploring agentic developer tools and reproducible research pipelines." },
-      { name: "Mathematical Reading", detail: "Collecting classic applied math and deep learning study notes." },
-      { name: "Everyday Cooking & Life", detail: "Enjoying structured recipes and recharging away from the desk." }
+      { name: "Axiomatization of Mathematics", detail: "Exploring the axiomatic foundations and formal structures of mathematics." },
+      { name: "Aeromodeling", detail: "Building and flying radio-controlled model aircraft." },
+      { name: "Extreme Sports", detail: "High-adrenaline outdoor adventure and action sports." }
     ]
   },
 
