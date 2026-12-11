@@ -75,7 +75,7 @@ window.SITE_CONFIG = {
     personal: [
       { name: "AI Coding Workflows", detail: "Exploring agentic developer tools and reproducible research pipelines." },
       { name: "Axiomatization of Mathematics", detail: "Exploring the axiomatic foundations and formal structures of mathematics." },
-      { name: "Aeromodeling", detail: "Building and flying radio-controlled model aircraft." },
+      { name: "UAVs & Aeromodeling", detail: "Building, tuning, and flying drones and radio-controlled model aircraft." },
       { name: "Extreme Sports", detail: "High-adrenaline outdoor adventure and action sports." }
     ]
   },
