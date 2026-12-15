@@ -466,6 +466,31 @@
       eduGrid.appendChild(card);
     });
 
+    var honorsGrid = document.getElementById("honors-grid");
+    var honorsHead = document.getElementById("honors-head");
+    if (honorsGrid) {
+      honorsGrid.innerHTML = "";
+      var honors = config.honors || [];
+      if (honorsHead) honorsHead.style.display = honors.length ? "" : "none";
+      honors.forEach(function (h) {
+        var card = el("div", "edu-card");
+        var top = el("div", "edu-top");
+        top.appendChild(el("h3", "edu-degree", h.title));
+        top.appendChild(el("span", "edu-period", h.year));
+        card.appendChild(top);
+        if (h.organizer) card.appendChild(el("p", "edu-inst", h.organizer));
+        if (h.detail) card.appendChild(el("p", "edu-detail", h.detail));
+        if (h.certificateUrl) {
+          var a = el("a", "btn btn-secondary btn-sm", "View certificate");
+          a.href = h.certificateUrl;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          card.appendChild(a);
+        }
+        honorsGrid.appendChild(card);
+      });
+    }
+
     var grid = document.getElementById("score-grid");
     grid.innerHTML = "";
     var visibleScores = (config.scores || []).filter(function (item) {

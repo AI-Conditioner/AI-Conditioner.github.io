@@ -54,6 +54,16 @@ window.SITE_CONFIG = {
     }
   ],
 
+  honors: [
+    {
+      title: "Third Prize, 15th Chinese Mathematics Competitions for College Students (Mathematics Category A)",
+      organizer: "Chinese Mathematical Society · Shaanxi Division (provincial level)",
+      year: "2023",
+      detail: "Awarded to Xi'an Jiaotong University undergraduate Kunjian Wang.",
+      certificateUrl: "./assets/cmc-2023-third-prize.pdf"
+    }
+  ],
+
   interests: {
     research: [
       {
