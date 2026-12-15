@@ -376,7 +376,7 @@
 
       var right = el("div", "paper-right");
       var title = el("h3", "paper-title");
-      var primaryUrl = paper.arxivUrl || (paper.arxivId ? "https://arxiv.org/abs/" + paper.arxivId : "#");
+      var primaryUrl = paper.arxivUrl || (paper.arxivId ? "https://arxiv.org/abs/" + paper.arxivId : (paper.pdfUrl || "#"));
       var titleLink = el("a", "", paper.title);
       titleLink.href = primaryUrl;
       titleLink.target = "_blank";
