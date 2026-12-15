@@ -86,14 +86,16 @@ window.SITE_CONFIG = {
       title: "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
       authors: "Kunjian Wang",
       highlightAuthor: "Kunjian Wang",
-      badge: "Prepared for arXiv",
+      badge: "arXiv:2612.22881",
       topic: "LLM / Formal Verification",
-      venue: "Preprint (Prepared for arXiv submission)",
+      venue: "arXiv:2612.22881 (cs.LG)",
       year: "2026",
+      arxivId: "2612.22881",
+      arxivUrl: "https://arxiv.org/abs/2612.22881",
       tldr: "Compiles canonical stabilizer DAGs (ResourceFlowDAG) 1-to-1 into Structural Python, Affine Move-Only Rust (edition 2024), and Linear Stim QEC across zero-code, math-only, and code-pretrained 1B DataDecide models on TPU v5e, exposing a 3.9x substructural verbosity tax, 61.7% Stim OOD resource violations (suppressed up to 18.3 pp by GRPO), a +72.7 pp Rust probe-generation dissociation, and 55.0%-100% permutation shortcut gaps.",
       abstract: "Whether transformer language models genuinely acquire substructural invariants--unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation--is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical stabilizer directed acyclic graphs (ResourceFlowDAG) one-to-one into Structural Python, Affine Move-Only Rust (edition 2024), and Linear Stim QEC (evaluated strictly under the classical Stim stabilizer simulator rather than physical quantum hardware), paired with four-way formal verifiers and counterfactual anti-shortcut suites across zero-code, math-only, and code-pretrained 1B DataDecide models on TPU v5e. Controlling for tokenization and decode caps exposes a 3.9x substructural verbosity tax: affine Rust averages 736.1 estimated ID tokens versus 187.3 for Stim, causing 1,500/1,500 failed Rust rollouts to truncate at the 512-token cap while achieving 100% (7/7) accuracy on budget-fitting instances; on unconfounded OOD-Scale Stim circuits (100% <= 1,024 tokens), substructural Resource Violation Rate (RVR = 61.7%, or 90.2% of all failures) dominates failure, mirroring Python's 58.3% semantic error rate. Classical code pretraining (dolma1_7) yields positive early OOD-Scale transfer (35.0% vs. 15.0% at 3M tokens, p = 0.00183), while 10 iterations of Group Relative Policy Optimization (GRPO) suppress Stim OOD-Scale RVR by up to 18.3 percentage points (61.7% -> 43.3%) and Regime-Shift RVR by 10.0 points (26.7% -> 16.7%). Finally, residual-stream linear probes uncover a +72.7 pp representation-generation dissociation in Rust (81.7% Macro-F1 vs. 9.0% ID Pass@1), and qubit-permutation tests reveal 55.0%-100% relative shortcut gaps.",
       pdfUrl: "./assets/substructural-logic-paper.pdf",
-      bibtex: "@misc{wang2026substructural,\n  title={Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors},\n  author={Kunjian Wang},\n  year={2026},\n  note={Preprint, prepared for arXiv submission}\n}"
+      bibtex: "@misc{wang2026substructural,\n  title={Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors},\n  author={Kunjian Wang},\n  year={2026},\n  eprint={2612.22881},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.22881}\n}"
     },
     {
       title: "Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs",
@@ -168,14 +170,14 @@ window.SITE_CONFIG = {
       name: "M.S. Graduate Transcript (GSCAEP · CSRC)",
       overall: "3.18 / 4.00",
       overallLabel: "GPA · 32.0 Credits",
-      date: "May 15, 2026",
-      note: "Applied Mathematics · Official Graduate Transcript",
+      date: "Dec 8, 2026",
+      note: "Applied Mathematics · Official English Graduate Transcript",
       reportPdfUrl: "./assets/transcript.pdf",
       breakdown: [
         { label: "Numerical Analysis", value: "95.0" },
         { label: "Applied Modern Algebra", value: "A-" },
         { label: "Large-Scale Scientific Computing", value: "B" },
-        { label: "Proposal Defense", value: "Pass (Dec 2025)" }
+        { label: "Proposal & Mid-term", value: "Pass (Dec 2025 / Jul 2026)" }
       ]
     }
   ]
