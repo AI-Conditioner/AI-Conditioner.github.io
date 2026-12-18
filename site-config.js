@@ -182,7 +182,7 @@ window.SITE_CONFIG = {
       overallLabel: "GPA · 32.0 Credits",
       date: "Dec 8, 2026",
       note: "Applied Mathematics · Official English Graduate Transcript",
-      reportPdfUrl: "./assets/transcript.pdf",
+      reportPdfUrl: "./assets/GSCAEP%20EN%20transcript.pdf",
       breakdown: [
         { label: "Numerical Analysis", value: "95.0" },
         { label: "Applied Modern Algebra", value: "A-" },
