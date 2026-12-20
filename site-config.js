@@ -92,7 +92,7 @@ window.SITE_CONFIG = {
       { name: "Axiomatization of Mathematics", detail: "Exploring the axiomatic foundations and formal structures of mathematics." },
       { name: "UAVs & Aeromodeling", detail: "Building, tuning, and flying drones and radio-controlled model aircraft." },
       { name: "Extreme Sports", detail: "High-adrenaline outdoor adventure and action sports." },
-      { name: "Geek Interests", detail: "Linux distributions (Arch Linux, Gentoo Linux, NixOS), the Linux graphics stack, and network engineering & debugging." }
+      { name: "Geek Interests", detail: "Linux distributions (Arch Linux, Gentoo Linux, NixOS), Android OS customization (migrating domestic OPPO ColorOS to LineageOS and GrapheneOS-derived RestlessOS to resolve domestic-ROM risk-control restrictions for Anthropic's Claude), the Linux graphics stack, and network engineering & debugging." }
     ]
   },
 
@@ -128,9 +128,8 @@ window.SITE_CONFIG = {
     }
   ],
 
-  // CV 模块暂保留板块常驻并留空；后续放入 assets/cv.pdf 后将 pdfUrl 改为 "./assets/cv.pdf"
   cv: {
-    pdfUrl: ""
+    pdfUrl: "./assets/Kunjian_Wang_CV_EN.pdf"
   },
 
   // 官方成绩与成绩单（覆盖 assets/ 下的全部 3 份 PDF 文件）
