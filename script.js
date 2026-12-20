@@ -184,6 +184,28 @@
       if (heroEmailBtn && heroEmailBtn.parentElement) heroEmailBtn.parentElement.style.display = "none";
     }
 
+    var domainsRow = document.getElementById("profile-domains-row");
+    var domainsBox = document.getElementById("profile-domains");
+    var contactDomains = document.getElementById("contact-domains");
+    var ownedDomains = profile.ownedDomains || [];
+    if (domainsBox) {
+      domainsBox.innerHTML = "";
+      ownedDomains.forEach(function (domain) {
+        var btn = el("button", "domain-item", domain);
+        btn.type = "button";
+        btn.title = "Copy " + domain;
+        btn.addEventListener("click", function () {
+          copyText(domain, "Copied: " + domain);
+        });
+        domainsBox.appendChild(btn);
+      });
+    }
+    if (domainsRow) domainsRow.hidden = ownedDomains.length === 0;
+    if (contactDomains) {
+      contactDomains.textContent = ownedDomains.length ? "Owned domains: " + ownedDomains.join(" · ") : "";
+      contactDomains.hidden = ownedDomains.length === 0;
+    }
+
     var bioBox = document.getElementById("profile-bio");
     bioBox.innerHTML = "";
     (profile.bioParagraphs || []).forEach(function (para) {

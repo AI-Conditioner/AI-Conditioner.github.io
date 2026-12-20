@@ -73,6 +73,10 @@
                   <span id="profile-email-text"></span>
                 </button>
               </div>
+              <div class="meta-row meta-domains" id="profile-domains-row" hidden>
+                <span class="domains-heading">Owned Domains</span>
+                <div class="domains-list" id="profile-domains"></div>
+              </div>
               <div class="openalex-box" id="openalex-box" hidden>
                 <span class="meta-label">OpenAlex Live Stats</span>
                 <p class="openalex-text" id="openalex-stats"></p>
@@ -148,6 +152,7 @@
         <div>
           <h2 data-i18n="contactHeading">Contact</h2>
           <p data-i18n="contactSub">Feel free to reach out regarding Ph.D. openings, preprints, or research collaborations.</p>
+          <p class="contact-domains" id="contact-domains" hidden></p>
         </div>
         <div class="contact-actions">
           <button type="button" class="btn btn-primary" id="copy-email-btn" data-i18n="copyEmailBtn">Copy Email</button>
