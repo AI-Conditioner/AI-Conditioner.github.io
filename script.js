@@ -406,9 +406,9 @@
         actions.appendChild(absLink);
       }
 
-      if (paper.pdfUrl || paper.arxivId) {
+      if (paper.pdfUrl) {
         var pdfLink = el("a", "btn btn-secondary btn-sm", "PDF");
-        pdfLink.href = paper.pdfUrl || ("https://arxiv.org/pdf/" + paper.arxivId);
+        pdfLink.href = paper.pdfUrl;
         pdfLink.target = "_blank";
         pdfLink.rel = "noopener noreferrer";
         actions.appendChild(pdfLink);
