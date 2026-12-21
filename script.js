@@ -191,18 +191,29 @@
     if (domainsBox) {
       domainsBox.innerHTML = "";
       ownedDomains.forEach(function (domain) {
-        var btn = el("button", "domain-item", domain);
-        btn.type = "button";
-        btn.title = "Copy " + domain;
-        btn.addEventListener("click", function () {
-          copyText(domain, "Copied: " + domain);
-        });
-        domainsBox.appendChild(btn);
+        var link = el("a", "domain-item", domain);
+        link.href = /^https?:\/\//i.test(domain) ? domain : "https://" + domain;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        domainsBox.appendChild(link);
       });
     }
     if (domainsRow) domainsRow.hidden = ownedDomains.length === 0;
     if (contactDomains) {
-      contactDomains.textContent = ownedDomains.length ? "Owned domains: " + ownedDomains.join(" · ") : "";
+      contactDomains.innerHTML = "";
+      if (ownedDomains.length) {
+        contactDomains.appendChild(document.createTextNode("Owned domains: "));
+        ownedDomains.forEach(function (domain, idx) {
+          if (idx > 0) {
+            contactDomains.appendChild(document.createTextNode(" · "));
+          }
+          var link = el("a", "", domain);
+          link.href = /^https?:\/\//i.test(domain) ? domain : "https://" + domain;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          contactDomains.appendChild(link);
+        });
+      }
       contactDomains.hidden = ownedDomains.length === 0;
     }
 

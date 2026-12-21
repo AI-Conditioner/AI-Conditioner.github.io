@@ -329,18 +329,15 @@ h4 {
 }
 
 .domain-item {
-  padding: 0;
-  border: none;
-  background: transparent;
-  color: var(--ink-secondary);
+  align-self: flex-start;
+  color: var(--accent);
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.79rem;
-  text-align: left;
-  cursor: pointer;
+  text-decoration: none;
 }
 
 .domain-item:hover {
-  color: var(--accent);
+  color: var(--accent-hover);
   text-decoration: underline;
 }
 
