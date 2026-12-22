@@ -11,6 +11,7 @@
   --accent: #6cb6ff;
   --accent-hover: #9cd0ff;
   --font-sans: system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
 }
 
 [data-theme="light"] {
@@ -59,7 +60,10 @@ a:hover {
 }
 
 code,
-pre,
+pre {
+  font-family: var(--font-mono);
+}
+
 button,
 input,
 select,
@@ -330,6 +334,7 @@ h4 {
 .domain-item {
   align-self: flex-start;
   color: var(--accent);
+  font-family: var(--font-mono);
   font-size: 0.79rem;
   text-decoration: none;
 }
