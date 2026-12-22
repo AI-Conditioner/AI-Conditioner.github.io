@@ -10,9 +10,7 @@
   --border: #1f242c;
   --accent: #6cb6ff;
   --accent-hover: #9cd0ff;
-  --font-sans: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --font-serif: "Georgia", "Times New Roman", "Songti SC", "SimSun", serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: system-ui, sans-serif;
 }
 
 [data-theme="light"] {
@@ -61,8 +59,12 @@ a:hover {
 }
 
 code,
-pre {
-  font-family: var(--font-mono);
+pre,
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
 }
 
 h1,
@@ -177,7 +179,6 @@ h4 {
 }
 
 .hero-title {
-  font-family: var(--font-serif);
   font-size: clamp(1.75rem, 3.2vw, 2.1rem);
   line-height: 1.2;
   margin-bottom: 0.3rem;
@@ -188,7 +189,6 @@ h4 {
 }
 
 .hero-native {
-  font-family: var(--font-sans);
   font-size: 0.56em;
   font-weight: 400;
   color: var(--ink-muted);
@@ -259,7 +259,6 @@ h4 {
   height: 185px;
   border: 1px solid var(--border);
   border-radius: 6px;
-  font-family: var(--font-serif);
   font-size: 2rem;
   color: var(--ink-muted);
 }
@@ -331,7 +330,6 @@ h4 {
 .domain-item {
   align-self: flex-start;
   color: var(--accent);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.79rem;
   text-decoration: none;
 }
@@ -354,7 +352,6 @@ h4 {
 }
 
 .section-head h2 {
-  font-family: var(--font-serif);
   font-size: 1.25rem;
   line-height: 1.3;
   margin-bottom: 0.2rem;
@@ -727,7 +724,6 @@ h4 {
 }
 
 .contact-box h2 {
-  font-family: var(--font-serif);
   font-size: 1.2rem;
   margin-bottom: 0.15rem;
 }
