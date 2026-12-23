@@ -91,7 +91,7 @@ window.SITE_CONFIG = {
       { name: "AI Coding Workflows", detail: "Exploring agentic developer tools and reproducible research pipelines." },
       { name: "Axiomatization of Mathematics", detail: "Exploring the axiomatic foundations and formal structures of mathematics." },
       { name: "UAVs & Aeromodeling", detail: "Building, tuning, and flying drones and radio-controlled model aircraft." },
-      { name: "Extreme Sports", detail: "High-adrenaline outdoor adventure and action sports." },
+      { name: "Extreme Sports", detail: "Bungee jumping, skydiving, and diving." },
       { name: "Geek Interests", detail: "Linux distributions (Arch Linux, Gentoo Linux, NixOS), Android OS customization (migrating domestic OPPO ColorOS to LineageOS and GrapheneOS-derived RestlessOS to resolve domestic-ROM risk-control restrictions for Anthropic's Claude), the Linux graphics stack, and network engineering & debugging." }
     ]
   },
