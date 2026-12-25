@@ -34,7 +34,10 @@ window.SITE_CONFIG = {
       "My background bridges numerical analysis, scientific computing, and machine learning. I am preparing applications for Ph.D. programs in the United States."
     ],
     heroLinks: [
+      { label: "Google Scholar", url: "https://scholar.google.com/citations?hl=en&user=OtnX8dkAAAAJ" },
+      { label: "arXiv", url: "https://arxiv.org/a/0009-0001-1015-5239.html" },
       { label: "GitHub", url: "https://github.com/AI-Conditioner" },
+      { label: "LinkedIn", url: "https://www.linkedin.com/in/kunjian-wang-30a639449/" },
       { label: "TikTok", url: "https://www.tiktok.com/@ai_conditioner" },
       { label: "Instagram", url: "https://www.instagram.com/ai_conditioner/" },
       { label: "CV", url: "#cv" },
