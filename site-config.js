@@ -66,8 +66,8 @@ window.SITE_CONFIG = {
     {
       title: "First-Class Graduate Academic Scholarship (2 Consecutive Years)",
       organizer: "Graduate School of CAEP / Beijing Computational Science Research Center (CSRC)",
-      year: "2024 – 2026",
-      detail: "Awarded consecutively for graduate academic performance during M.S. study."
+      year: "2025, 2026",
+      detail: "Awarded consecutively in 2025 and 2026 for graduate academic performance during M.S. study."
     },
     {
       title: "Third Prize, 15th Chinese Mathematics Competitions for College Students (Mathematics Category A)",
