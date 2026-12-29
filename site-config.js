@@ -52,17 +52,23 @@ window.SITE_CONFIG = {
       degree: "M.S. in Applied Mathematics",
       institution: "Beijing Computational Science Research Center (CSRC), Graduate School of CAEP",
       period: "2024 – 2027 (Expected)",
-      detail: "GPA: 3.18 / 4.00 (32.0 Credits) · Numerical Analysis (95.0), Applied Modern Algebra (A-)"
+      detail: "GPA: 3.18 / 4.00 (32.0 Credits) · Advisor: Prof. Chen Jia · Numerical Analysis (95.0), Applied Modern Algebra (A-, Tsinghua), Large-Scale Scientific Computing (Tsinghua), Finite Element Methods and Applications (CAEP)"
     },
     {
       degree: "B.S. in Mathematics and Applied Mathematics",
       institution: "Xi'an Jiaotong University (XJTU)",
       period: "2020 – 2024",
-      detail: "Xi'an, China"
+      detail: "Xi'an, China · Thesis: Trace Reconstruction and Error-Correcting Codes for DNA Data Storage"
     }
   ],
 
   honors: [
+    {
+      title: "First-Class Graduate Academic Scholarship (2 Consecutive Years)",
+      organizer: "Graduate School of CAEP / Beijing Computational Science Research Center (CSRC)",
+      year: "2024 – 2026",
+      detail: "Awarded consecutively for graduate academic performance during M.S. study."
+    },
     {
       title: "Third Prize, 15th Chinese Mathematics Competitions for College Students (Mathematics Category A)",
       organizer: "Chinese Mathematical Society · Shaanxi Division (provincial level)",
@@ -75,19 +81,19 @@ window.SITE_CONFIG = {
   interests: {
     research: [
       {
-        title: "Numerical Analysis & Scientific Computing",
-        description: "Finite element methods, variational principles, large-scale scientific computing, and computational fluid dynamics.",
-        tags: ["Numerical Analysis", "FEM", "Scientific Computing"]
+        title: "Reliable & Resource-Bounded ML Systems",
+        description: "Memory-bounded training and inference in pure JAX across GPU/TPU hardware, chunked reverse-mode autodiff, and reproducible systems diagnostics.",
+        tags: ["MLSys", "Pure JAX", "Memory-Bounded Training"]
       },
       {
-        title: "Applied Mathematics & Algebra",
-        description: "Mathematical foundations of modeling, applied modern algebra, and mathematical logic for rigorous computation.",
-        tags: ["Applied Math", "Modern Algebra", "PDEs"]
+        title: "Formal Verification & Substructural Logic for LLMs",
+        description: "Substructural resource invariants (structural, affine, linear), formal verifier feedback, low-VRAM RLVR/GRPO, and anti-shortcut evaluation for language models.",
+        tags: ["Formal Verification", "Substructural Logic", "RLVR"]
       },
       {
-        title: "LLM Reasoning & AI for Science",
-        description: "Exploring mathematical reasoning in foundation models, multi-agent workflows, and quantitative modeling.",
-        tags: ["AI4Science", "LLM Reasoning", "AI Agents"]
+        title: "Second-Order Neural Optimization & Scientific ML",
+        description: "Curvature preconditioning (Woodbury-Nystrom, Gauss-Newton), variational principles, Functional Variational ALM, and neural solvers for high-order PDEs.",
+        tags: ["Second-Order Optimization", "SciML", "Neural PDEs"]
       }
     ],
     personal: [
